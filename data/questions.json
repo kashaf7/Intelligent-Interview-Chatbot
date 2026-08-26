@@ -1,0 +1,265 @@
+{
+  "Data Analyst": {
+    "technical": [
+      {
+        "question": "What is the difference between a list and a tuple in Python?",
+        "difficulty": "Easy",
+        "keywords": [
+          "mutable",
+          "immutable",
+          "list",
+          "tuple",
+          "change",
+          "modify"
+        ]
+      },
+      {
+        "question": "What is the difference between INNER JOIN and LEFT JOIN in SQL?",
+        "difficulty": "Medium",
+        "keywords": [
+          "inner join",
+          "left join",
+          "matching",
+          "rows",
+          "all rows",
+          "null"
+        ]
+      },
+      {
+        "question": "What is the difference between supervised and unsupervised learning?",
+        "difficulty": "Medium",
+        "keywords": [
+          "supervised",
+          "unsupervised",
+          "labeled data",
+          "unlabeled data",
+          "classification",
+          "regression",
+          "clustering"
+        ]
+      }
+    ],
+    "hr": [
+      {
+        "question": "Tell me about yourself.",
+        "keywords": [
+          "education",
+          "skills",
+          "projects",
+          "experience",
+          "goals"
+        ]
+      },
+      {
+        "question": "Why do you want to become a Data Analyst?",
+        "keywords": [
+          "data",
+          "analysis",
+          "insights",
+          "problem solving",
+          "business",
+          "sql",
+          "python"
+        ]
+      }
+    ]
+  },
+
+  "Data Scientist": {
+    "technical": [
+      {
+        "question": "What is the difference between supervised and unsupervised learning?",
+        "difficulty": "Easy",
+        "keywords": [
+          "supervised",
+          "unsupervised",
+          "labeled data",
+          "unlabeled data",
+          "classification",
+          "regression",
+          "clustering"
+        ]
+      },
+      {
+        "question": "What is overfitting and how can you prevent it?",
+        "difficulty": "Medium",
+        "keywords": [
+          "overfitting",
+          "training data",
+          "unseen data",
+          "generalization",
+          "regularization",
+          "dropout",
+          "cross validation"
+        ]
+      },
+      {
+        "question": "Explain the difference between precision and recall.",
+        "difficulty": "Medium",
+        "keywords": [
+          "precision",
+          "recall",
+          "true positive",
+          "false positive",
+          "false negative",
+          "predicted positive",
+          "actual positive"
+        ]
+      }
+    ],
+    "hr": [
+      {
+        "question": "Tell me about yourself.",
+        "keywords": [
+          "education",
+          "skills",
+          "projects",
+          "experience",
+          "goals"
+        ]
+      },
+      {
+        "question": "Why do you want to become a Data Scientist?",
+        "keywords": [
+          "data",
+          "machine learning",
+          "statistics",
+          "problem solving",
+          "models",
+          "python"
+        ]
+      }
+    ]
+  },
+
+  "Machine Learning Engineer": {
+    "technical": [
+      {
+        "question": "What is the difference between a machine learning model and an algorithm?",
+        "difficulty": "Easy",
+        "keywords": [
+          "model",
+          "algorithm",
+          "learn",
+          "data",
+          "prediction",
+          "rules"
+        ]
+      },
+      {
+        "question": "What is overfitting and how can you prevent it?",
+        "difficulty": "Medium",
+        "keywords": [
+          "overfitting",
+          "training data",
+          "unseen data",
+          "generalization",
+          "regularization",
+          "dropout",
+          "cross validation"
+        ]
+      },
+      {
+        "question": "What is the purpose of train, validation, and test datasets?",
+        "difficulty": "Medium",
+        "keywords": [
+          "training",
+          "validation",
+          "testing",
+          "train dataset",
+          "validation dataset",
+          "test dataset",
+          "unseen data",
+          "model evaluation"
+        ]
+      }
+    ],
+    "hr": [
+      {
+        "question": "Tell me about yourself.",
+        "keywords": [
+          "education",
+          "skills",
+          "projects",
+          "experience",
+          "goals"
+        ]
+      },
+      {
+        "question": "Why do you want to become a Machine Learning Engineer?",
+        "keywords": [
+          "machine learning",
+          "models",
+          "python",
+          "deployment",
+          "problem solving",
+          "projects"
+        ]
+      }
+    ]
+  },
+
+  "Python Developer": {
+    "technical": [
+      {
+        "question": "What is the difference between a list and a tuple in Python?",
+        "difficulty": "Easy",
+        "keywords": [
+          "mutable",
+          "immutable",
+          "list",
+          "tuple",
+          "change",
+          "modify"
+        ]
+      },
+      {
+        "question": "Explain the difference between a shallow copy and a deep copy.",
+        "difficulty": "Medium",
+        "keywords": [
+          "shallow copy",
+          "deep copy",
+          "nested",
+          "reference",
+          "independent",
+          "copy"
+        ]
+      },
+      {
+        "question": "What are Python decorators?",
+        "difficulty": "Hard",
+        "keywords": [
+          "decorator",
+          "function",
+          "wrapper",
+          "modify",
+          "behavior",
+          "higher order function"
+        ]
+      }
+    ],
+    "hr": [
+      {
+        "question": "Tell me about yourself.",
+        "keywords": [
+          "education",
+          "skills",
+          "projects",
+          "experience",
+          "goals"
+        ]
+      },
+      {
+        "question": "Why do you want to become a Python Developer?",
+        "keywords": [
+          "python",
+          "programming",
+          "projects",
+          "problem solving",
+          "software",
+          "development"
+        ]
+      }
+    ]
+  }
+}
